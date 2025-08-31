@@ -21,8 +21,6 @@ Deployed on Vercel with a custom domain
 🛠️ Tech Stack
 Frontend: HTML, CSS, JavaScript, React, Next.js, TailwindCSS
 
-Design: Figma, Adobe XD
-
 Deployment: Vercel 
 
 📬 Contact Me
@@ -30,7 +28,6 @@ Deployment: Vercel
 
 💼 LinkedIn: https://www.linkedin.com/in/harsh-kumar-sharma-87a85024b/
 
-🖥️ GitHub: [your GitHub profile]
-
 🌐 Portfolio Website: https://my-portfolio-mu-blue-61.vercel.app/
+
 
